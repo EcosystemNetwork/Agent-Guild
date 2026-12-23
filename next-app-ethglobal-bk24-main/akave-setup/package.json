@@ -1,0 +1,15 @@
+{
+  "name": "akave-item",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "create-bucket": "node src/createBucket.js"
+  },
+  "type": "module",
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "axios": "^1.23.0"
+  }
+}
