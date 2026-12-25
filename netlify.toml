@@ -1,0 +1,9 @@
+# Deploy only the Next.js app. Without a base directory Netlify publishes the
+# whole repo and rejects Hardhat Ignition's "Module#Contract.json" artifacts.
+[build]
+  base = "app/nextjs"
+  command = "pnpm build"
+  publish = ".next"
+
+[build.environment]
+  NODE_VERSION = "22"
